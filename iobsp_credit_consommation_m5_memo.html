@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fiche mémo — Les caractéristiques financières du crédit</title><style>
+:root{--prune:#8C1E70;--prune-fonce:#5E1349;--prune-clair:#F4E6EE;--accent:#C77BAA;
+ --vert:#283C28;--gris:#3C3C3C;--gris-moyen:#8A7A85;--filet:#E8DCE5;--creme:#FAF6F8;
+ --ok:#2F7A4F;--ko:#B23B3B;--amb:#B5852A;}
+*{box-sizing:border-box}
+body{margin:0;background:var(--creme);color:var(--gris);
+ font-family:"Nunito","Segoe UI",Helvetica,Arial,sans-serif;font-size:16px;line-height:1.62}
+.wrap{max-width:900px;margin:0 auto;padding:0 18px 60px}
+header.bandeau{background:var(--prune-fonce);color:#fff;padding:18px 0;border-bottom:4px solid var(--accent)}
+header.bandeau .wrap{padding-bottom:0}
+.chapitre{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:#EAD3E3}
+.chapitre span{color:var(--accent);margin:0 6px}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:27px;line-height:1.25;margin:8px 0 4px;color:#fff}
+.sous{color:#EAD3E3;font-size:14.5px;margin:0}
+h2{font-family:Georgia,"Times New Roman",serif;font-size:20px;color:var(--prune-fonce);
+ margin:34px 0 0;padding-bottom:8px;border-bottom:2px solid var(--filet)}
+h2 .num{color:var(--accent);margin-right:8px}
+h3{font-size:15px;color:var(--vert);margin:20px 0 8px;letter-spacing:.02em}
+.carte{background:#fff;border:1px solid var(--filet);border-radius:10px;padding:20px 22px;margin:18px 0;
+ box-shadow:0 1px 2px rgba(94,19,73,.05)}
+.enc{background:var(--prune-clair);border-left:5px solid var(--prune);padding:14px 18px;
+ border-radius:0 8px 8px 0;margin:18px 0;font-size:15.2px}
+.enc .t{display:block;font-size:11.5px;letter-spacing:.11em;text-transform:uppercase;
+ font-weight:800;color:var(--prune-fonce);margin-bottom:6px}
+.enc.al{background:#FBF4F4;border-left-color:var(--ko)}.enc.al .t{color:var(--ko)}
+.enc.ci{background:#FCF8F0;border-left-color:var(--amb)}.enc.ci .t{color:#8A6418}
+.situ{background:#FCF9FB;border:1px dashed var(--filet);border-radius:8px;padding:16px 18px;margin:16px 0;font-size:15.2px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+.duo>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:15px 17px;font-size:14.8px}
+.duo .h{font-weight:800;color:var(--prune-fonce);margin-bottom:7px;font-size:14.5px}
+.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}
+.tri>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:14px 15px;font-size:14.3px}
+.quad{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:16px 0}
+.quad>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:12px 13px;font-size:13.6px}
+.quad .h{font-weight:800;color:var(--prune-fonce);margin-bottom:6px;font-size:13px;
+ text-transform:uppercase;letter-spacing:.04em}
+.tri .h{font-weight:800;color:var(--prune-fonce);margin-bottom:6px;font-size:13.5px;
+ text-transform:uppercase;letter-spacing:.05em}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14.8px;background:#fff}
+th,td{border:1px solid var(--filet);padding:9px 12px;text-align:left}
+thead th{background:var(--prune-clair);color:var(--prune-fonce);font-size:13.5px}
+tbody th{font-weight:600;color:var(--gris)}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.tot td,tr.tot th{background:#FBF3F8;font-weight:800;color:var(--prune-fonce)}
+.dl{display:inline-flex;align-items:center;gap:9px;background:var(--prune);color:#fff;text-decoration:none;
+ padding:11px 20px;border-radius:8px;font-weight:700;font-size:15px;margin:20px 0 4px}
+.dl:hover{background:var(--prune-fonce)}
+ol.q{padding-left:0;list-style:none;counter-reset:q}
+ol.q>li{margin:16px 0;padding-left:38px;position:relative}
+ol.q>li::before{counter-increment:q;content:counter(q);position:absolute;left:0;top:1px;
+ width:26px;height:26px;border-radius:50%;background:var(--prune-clair);color:var(--prune-fonce);
+ font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center}
+b,strong{color:var(--vert)}
+footer{text-align:center;font-size:12.5px;color:var(--gris-moyen);padding:26px 18px 12px;
+ border-top:1px solid var(--filet);margin-top:44px}
+@media(max-width:860px){.quad{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.duo,.tri,.quad{grid-template-columns:1fr}h1{font-size:22px}}
+@media print{body{background:#fff}.dl{display:none}header.bandeau{background:#5E1349 !important;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+td{vertical-align:top}td:first-child{white-space:nowrap}.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}.tri>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:14px 15px;font-size:14.3px}.tri .h,.duo .h{font-weight:800;color:var(--prune-fonce);margin-bottom:6px;font-size:13.5px;text-transform:uppercase;letter-spacing:.05em}.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}.duo>div{background:#fff;border:1px solid var(--filet);border-radius:9px;padding:15px 17px;font-size:14.8px}@media(max-width:640px){.tri,.duo{grid-template-columns:1fr}}.enc,tr,.tri,.duo{break-inside:avoid}
+.enc p,.cols p{margin:6px 0}.enc.ok{background:#F1F7F3;border-left-color:var(--ok)}.enc.ok .t{color:var(--ok)}
+.cols{display:grid;gap:14px;margin:16px 0}.cols.c2{grid-template-columns:1fr 1fr}.cols.c3{grid-template-columns:repeat(3,1fr)}.cols.c4{grid-template-columns:repeat(4,1fr)}.cols.c5,.cols.c6{grid-template-columns:repeat(3,1fr)}
+.cols>div>.enc{margin:0;height:100%}.cols table{margin:0}
+p.src{font-size:12.5px;color:var(--gris-moyen);line-height:1.5}
+td,th{vertical-align:top}
+@media(max-width:760px){.cols.c2,.cols.c3,.cols.c4,.cols.c5,.cols.c6{grid-template-columns:1fr}}
+table.frise{table-layout:fixed;font-size:13px}.enc h3{margin:2px 0 8px;font-family:Georgia,serif;color:var(--prune-fonce);font-size:16px}
+.cols>div>.enc{margin:0}
+</style></head><body>
+<header class="bandeau"><div class="wrap"><div class="chapitre">IOBSP NIVEAU 2 · BLOC 2 · JOURNÉE 3 — MODULE 5</div><h1>Les caractéristiques financières du crédit</h1><p class="sous">Fiche mémo détaillée — TAEG, coût total, durée, échéances, usure</p></div></header>
+<main class="wrap"><a class="dl" href="J3_M5_Fiche_memo.pdf" download>⬇ Télécharger la fiche mémo (PDF)</a>
+<table><tbody><tr><td></td><td><b>1 · Les quatre chiffres de tout dossier</b></td></tr></tbody></table>
+<div class="cols c4"><div><div class="enc"><h3>Taux débiteur</h3><p>Calcule les intérêts sur le capital restant dû. <b>Ne sert pas à</b> <b>comparer.</b></p></div></div><div><div class="enc"><h3>TAEG</h3><p>Coût total en% annuel du montant emprunté. <b>Le seul</b> <b>indicateur de comparaison.</b></p></div></div><div><div class="enc"><h3>Coût total</h3><p>Tout ce qui s&#x27;ajoute au capital: intérêts + frais + assurance obligatoire.</p></div></div><div><div class="enc"><h3>Montant total dû</h3><p>Capital + coût total. Ce que le client sort en tout.</p></div></div></div>
+<h2>Montant total dû = montant total du crédit + coût total du crédit</h2>
+<p><b>Discipline de vocabulaire:</b> ne jamais dire « le taux» sans préciser lequel. C&#x27;est l&#x27;imprécision qui crée toute la confusion de ce module — et la plupart des erreurs à l&#x27;examen.</p>
+<table><tbody><tr><td></td><td><b>2 · L&#x27;assiette du TAEG</b></td></tr></tbody></table>
+<div class="cols c2"><div><div class="enc"><h3>Y entrent</h3><p>• Les <b>intérêts</b><br>• Les <b>frais de dossier</b><br>• La <b>rémunération de l&#x27;intermédiaire</b> — la vôtre<br>• Les frais d&#x27;ouverture ou de tenue de compte <b>imposés</b> pour obtenir le crédit<br>• Les frais liés aux <b>garanties exigées</b><br>• Le coût de l&#x27; <b>assurance obligatoire</b></p></div></div><div><div class="enc"><h3>N&#x27;y entrent pas</h3><p>• Le coût d&#x27;une assurance <b>réellement facultative</b><br>• Les <b>frais d&#x27;incident</b>: pénalités de retard, frais de rejet<br>• Les sommes dues en cas de <b>remboursement anticipé</b></p><p><i>Logique: le TAEG mesure le coût d&#x27;un déroulement normal, non celui d&#x27;un</i> <i>accident.</i></p></div></div></div>
+<div class="enc al"><p><b>LE PIÈGE DE L&#x27;ASSURANCE « FACULTATIVE»</b></p><p>Une assurance présentée comme facultative mais dont la souscription <b>conditionne en fait l&#x27;octroi</b> n&#x27;est pas facultative: son coût <b>doit entrer</b> <b>dans le TAEG</b>. Le qualificatif employé dans l&#x27;offre ne fait pas la règle — c&#x27;est la réalité de l&#x27;exigence qui compte.</p></div>
+<table><tbody><tr><td></td><td><b>3 · Le tableau d&#x27;amortissement</b></td></tr></tbody></table>
+<p>Quatre colonnes: montant de l&#x27;échéance · part d&#x27;intérêts · part de capital · capital restant dû.</p>
+<div class="enc"><span class="t">LE MÉCANISME</span><p>Les intérêts se calculent <b>chaque mois sur le capital restant dû</b>. Au début, ce capital est élevé: la part d&#x27;intérêts est forte et la part de capital faible. À mesure que le capital diminue, les intérêts diminuent et la part de capital augmente d&#x27;autant. <b>L&#x27;échéance, elle, ne bouge pas.</b></p></div>
+<table class="frise"><thead><tr><th><b>Échéance</b></th><th><b>Montant</b></th><th><b>dont intérêts</b></th><th><b>dont capital</b></th><th><b>Capital restant dû</b></th></tr></thead><tbody><tr><td><b>n° 1</b></td><td>281,27 €</td><td>59,00 €</td><td>222,27 €</td><td>11 777,73 €</td></tr><tr><td><b>n° 24</b></td><td>281,27 €</td><td>32,46 €</td><td>248,81 €</td><td>6 352,73 €</td></tr><tr><td><b>n° 48</b></td><td>281,27 €</td><td>1,38 €</td><td>279,89 €</td><td>0,00 €</td></tr></tbody></table>
+<p><i>Illustration: 12 000 € sur 48 mois à 5,90% — le dossier de l&#x27;exemple commenté.</i></p>
+<div class="enc ci"><p><b>CE QU&#x27;IL FAUT SAVOIR DIRE AU CLIENT</b></p><p>Après un an, il a versé 3 375 € mais n&#x27;a remboursé que <b>2 741 € de capital</b>: son capital restant dû est encore de 9 259 €. Il n&#x27;a pas remboursé un quart de son crédit. L&#x27;annoncer <b>avant</b> qu&#x27;il ne le découvre évite une déception — et souvent un litige.</p></div>
+<table><tbody><tr><td></td><td><b>4 · L&#x27;effet de la durée, et le piège du TAEG</b></td></tr></tbody></table>
+<table><thead><tr><th><b>Même crédit: 12 000 € à 5,90%, 150 € de</b> <b>frais</b></th><th><b>48 mois</b></th><th><b>72 mois</b></th></tr></thead><tbody><tr><td><b>Échéance mensuelle</b></td><td>281,27 €</td><td><b>198,31 €</b> — plus légère</td></tr><tr><td><b>Intérêts</b></td><td>1 500,98 €</td><td>2 278,23 €</td></tr><tr><td><b>Coût total</b></td><td>1 650,98 €</td><td><b>2 428,23 €</b> — plus cher de 777,25 €</td></tr><tr><td><b>Montant total dû</b></td><td>13 650,98 €</td><td>14 428,23 €</td></tr><tr><td><b>TAEG</b></td><td>≈ 6,75%</td><td><b>≈ 6,53%</b> — plus bas !</td></tr></tbody></table>
+<div class="enc"><span class="t">LE POINT CONTRE-INTUITIF DU MODULE</span><p><b>L&#x27;offre la moins chère en taux est la plus chère en euros.</b><br>Le TAEG est un <b>taux</b>, c&#x27;est-à-dire un coût rapporté au temps. Les frais fixes étalés sur six ans au lieu de quatre pèsent moins par année: <b>le</b> <b>taux baisse pendant que la facture monte</b>.</p><p><b>La règle:</b> le TAEG ne compare valablement que <b>deux offres à durée et montant identiques</b>. Dès que les durées diffèrent, c&#x27;est le <b>coût total</b> qui tranche. Un client qui choisit sur le seul TAEG choisira parfois l&#x27;offre la plus chère.</p></div>
+<table><tbody><tr><td></td><td><b>5 · Le taux d&#x27;usure</b></td></tr></tbody></table>
+<p>Constitue un prêt usuraire tout prêt conventionnel consenti à un taux effectif global qui excède, au moment où il est consenti, <b>de plus du tiers</b> le taux effectif moyen pratiqué au cours du <b>trimestre précédent</b> par les établissements de crédit pour des opérations de même nature.</p>
+<h2>Seuil de l&#x27;usure = TAEG moyen du trimestre précédent × 4/3</h2>
+<table><thead><tr><th><b>Élément</b></th><th><b>Règle</b></th></tr></thead><tbody><tr><td><b>Qui calcule</b></td><td>La Banque de France, par enquête trimestrielle auprès des établissements</td></tr><tr><td><b>Publication</b></td><td>Au <b>Journal officiel</b>, et mise à disposition du public par l&#x27;établissement prêteur</td></tr><tr><td><b>Catégories en crédit conso</b></td><td>Définies par le <b>montant emprunté</b> et non par la nature du prêt — apport de la <b>loi Lagarde</b>: <b>≤ 3 000 €</b> · <b>de 3</b> <b>000 à 6 000 €</b> · <b>&gt; 6 000 €</b></td></tr><tr><td><b>Logique des tranches</b></td><td>Plus le montant est faible, plus le plafond est élevé</td></tr><tr><td><b>Ce que l&#x27;on compare</b></td><td>Le <b>TAEG</b> de l&#x27;offre — jamais le taux débiteur</td></tr><tr><td><b>Sanction pénale</b></td><td>Délit: <b>2 ans d&#x27;emprisonnement et 300 000 € d&#x27;amende</b></td></tr><tr><td><b>Sanction civile</b></td><td>Les perceptions excessives s&#x27;imputent sur les intérêts, puis sur le capital</td></tr></tbody></table>
+<div class="enc ci"><span class="t">POURQUOI AUCUN SEUIL CHIFFRÉ NE FIGURE DANS CE SUPPORT</span><p>Les seuils sont <b>révisés chaque trimestre</b>. Un chiffre inscrit ici serait faux en quelques semaines. Ce qui se retient, c&#x27;est la <b>méthode</b> — moyenne du trimestre précédent, majorée d&#x27;un tiers, par tranche de montant — et le <b>réflexe</b>: relever le seuil en vigueur au trimestre où le crédit est consenti.</p></div>
+<table><tbody><tr><td></td><td><b>6 · Ce que change la réforme du 20 novembre 2026</b></td></tr></tbody></table>
+<table><thead><tr><th><b>Point</b></th><th><b>Effet</b></th></tr></thead><tbody><tr><td><b>Seuil de l&#x27;article L. 314-6</b></td><td>Porté de 75 000 € à <b>100 000 €</b>, en cohérence avec le nouveau plafond du champ (module 1)</td></tr><tr><td><b>Paiement fractionné, mini-crédits, découverts</b></td><td>Entrant dans le champ du crédit à la consommation, ils doivent désormais afficher un <b>TAEG</b> et respecter le <b>taux d&#x27;usure</b></td></tr><tr><td><b>Tranches de l&#x27;usure</b></td><td>Non modifiées par l&#x27;ordonnance — relèvent de la partie réglementaire</td></tr></tbody></table>
+<div class="enc ok"><p><b>CE QUI TOMBE À L&#x27;EXAMEN</b></p><p>• Taux débiteur ≠ TAEG. Le premier calcule, le second compare.<br>• Ce qui entre dans le TAEG: intérêts, frais de dossier, rémunération de l&#x27;intermédiaire, frais imposés, garanties, <b>assurance obligatoire</b>. • Ce qui en sort: assurance <b>réellement</b> facultative, frais d&#x27;incident, indemnités de remboursement anticipé.<br>• Coût total ≠ montant total dû. Montant total dû = capital + coût total.<br>• La part d&#x27;intérêts décroît parce que les intérêts se calculent sur le <b>capital restant dû</b>.<br>• Allonger la durée: échéance ↓, coût total ↑, et TAEG pouvant ↓. <b>Comparer les coûts totaux</b>, pas les taux.<br>• Usure: TAEG moyen du trimestre précédent majoré <b>d&#x27;un tiers</b> · trois tranches par montant · délit puni de 2 ans et 300 000 €.</p></div>
+<p><i>Sources: code de la consommation, art. L. 311-1 (définitions), L. 314-1 et s. (taux effectif global), L. 314-6 (usure), L. 341-50 (sanction pénale) · loi n° 2010-737 du 1 er juillet 2010</i> <i>(Lagarde — catégories d&#x27;usure par montant) · Banque de France, enquête trimestrielle et publication des seuils · ordonnance n° 2025-880 du 3 septembre 2025 · arrêté du 18</i> <i>juillet 2022, annexe A, point B.1. Les tranches réglementaires sont à vérifier avant diffusion.</i></p>
+</main>
+<footer>TMK Performances - N° Siret : 49841924100027 - Code NAF : 8559A</footer>
+</body></html>
